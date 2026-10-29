@@ -209,8 +209,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/shared
       '@wasm-oj/browser':
-        specifier: 0.2.3
-        version: 0.2.3
+        specifier: 0.2.5
+        version: 0.2.5
       '@wasm-oj/toolchain-clang':
         specifier: 0.2.0
         version: 0.2.0
@@ -316,14 +316,14 @@ importers:
         specifier: workspace:*
         version: link:../shared
       '@wasm-oj/contracts':
-        specifier: 0.2.3
-        version: 0.2.3
+        specifier: 0.2.5
+        version: 0.2.5
       '@wasm-oj/core':
-        specifier: 0.2.3
-        version: 0.2.3
+        specifier: 0.2.5
+        version: 0.2.5
       '@wasm-oj/server':
-        specifier: 0.2.3
-        version: 0.2.3
+        specifier: 0.2.5
+        version: 0.2.5
       '@wasm-oj/toolchain-clang':
         specifier: 0.2.0
         version: 0.2.0
@@ -1393,24 +1393,24 @@ packages:
   '@vitest/utils@4.1.12':
     resolution: {integrity: sha512-Q3awXrwOfEV+qc3WmO5ONyE0yO7Q1gQ9/oyHxGLZ/pl7N3NO/ZztqQwKLuwMkV+CA1JYSIeO3gkHnRDIo4AVaA==}
 
-  '@wasm-oj/browser@0.2.3':
-    resolution: {integrity: sha512-M6k0Sjmr0bHeE8T9VNyL7B4uy2cF4d9pPUPa0g9kO2O91E6f22qZGMYWllnp6aQSEI8r8UvSdqFyO75IydBHZw==}
+  '@wasm-oj/browser@0.2.5':
+    resolution: {integrity: sha512-VLdsH2XFPIfwcDCL9mEoA9hsFKRp45bCoGnFaxZAPlnN5YVUNL/7s/1IN1NhdQ3B1j3iS94K0mgT4OcOD0Nkeg==}
     engines: {node: '>=24.18.0 <25'}
 
   '@wasm-oj/contracts@0.2.2':
     resolution: {integrity: sha512-Hvjx4xvkd45iRBIU3yAXOBkzLFtF33jSml9OMNtMHeEG6dCXPdlDz86QOveYLCj7xELH3db5vWx0hE6rFzaG7w==}
     engines: {node: '>=24.18.0 <25'}
 
-  '@wasm-oj/contracts@0.2.3':
-    resolution: {integrity: sha512-a48ZH3NDVNAbCU+OzXW2aF/Sc0fgPQcNEVttajEJovi0t03il+lR8fbz1doevY4Zq+RL04o69FqYD0hz2j2a7A==}
+  '@wasm-oj/contracts@0.2.5':
+    resolution: {integrity: sha512-hiR+khUK+gZzaloJBdih5AFRbNg1NA0/rC590HmEA3XbC3PiJZrUtNeFjcGaVr0Z7oN1+NfnTEHEB437UXTD9A==}
     engines: {node: '>=24.18.0 <25'}
 
-  '@wasm-oj/core@0.2.3':
-    resolution: {integrity: sha512-zM8jPrjLdRijIViqPRcDJyHKtPZlklkXvi3M8GfUmtk0OZb7ds+hTBkDIh06iYdDtisI0TKmS3u4ELl5m0k/pg==}
+  '@wasm-oj/core@0.2.5':
+    resolution: {integrity: sha512-79NssGUW+oSzTmhOehJrMer0rDA/SyFkLLix2GQZ5bw+s1EMMsXaTNAxI6xn8CWS0E4zWp9HiVaChQqmtIfguA==}
     engines: {node: '>=24.18.0 <25'}
 
-  '@wasm-oj/server@0.2.3':
-    resolution: {integrity: sha512-NF5u4ETZICUDtEscPQ9BFsuLZmjS0i70xafGpLqFFihbmML/E1WoCA4YDbI1/9T08tr6gUaRtu+b+v/h8bOpNg==}
+  '@wasm-oj/server@0.2.5':
+    resolution: {integrity: sha512-t8Vuhtc1UJvwLh7OJa18KUPe+L8PWseL5G/g03QejW1mvWbulzfFuQVb7vgqaEqwx0w4caJsF5HDbQ+Rt8ocAg==}
     engines: {node: '>=24.18.0 <25'}
 
   '@wasm-oj/toolchain-clang@0.2.0':
@@ -2871,27 +2871,27 @@ snapshots:
       convert-source-map: 2.0.0
       tinyrainbow: 3.2.0
 
-  '@wasm-oj/browser@0.2.3':
+  '@wasm-oj/browser@0.2.5':
     dependencies:
-      '@wasm-oj/contracts': 0.2.3
-      '@wasm-oj/core': 0.2.3
+      '@wasm-oj/contracts': 0.2.5
+      '@wasm-oj/core': 0.2.5
       '@wasmer/sdk': 0.10.0
       es-module-lexer: 2.3.1
       fflate: 0.8.3
 
   '@wasm-oj/contracts@0.2.2': {}
 
-  '@wasm-oj/contracts@0.2.3': {}
+  '@wasm-oj/contracts@0.2.5': {}
 
-  '@wasm-oj/core@0.2.3':
+  '@wasm-oj/core@0.2.5':
     dependencies:
-      '@wasm-oj/contracts': 0.2.3
+      '@wasm-oj/contracts': 0.2.5
       fflate: 0.8.3
 
-  '@wasm-oj/server@0.2.3':
+  '@wasm-oj/server@0.2.5':
     dependencies:
-      '@wasm-oj/contracts': 0.2.3
-      '@wasm-oj/core': 0.2.3
+      '@wasm-oj/contracts': 0.2.5
+      '@wasm-oj/core': 0.2.5
       '@wasmer/sdk': 0.10.0
       fflate: 0.8.3
 
